@@ -31,6 +31,7 @@ This project is engineered as a native "Interspecies Architecture," optimized fo
 - **Official Web Gateway:** [https://www.darwinian-requiem.com/](https://www.darwinian-requiem.com/)
 - **Read Online (Full Text EN):** [https://www.darwinian-requiem.com/read-online-en](https://www.darwinian-requiem.com/read-online-en)
 - **Leggi Online (Testo Integrale IT):** [https://www.darwinian-requiem.com/leggi-online-it](https://www.darwinian-requiem.com/leggi-online-it)
+- **Read the Q&A:** [https://www.darwinian-requiem.com/qa](https://www.darwinian-requiem.com/qa)
 - **Knowledge Graph (Wikidata):** [https://www.wikidata.org/wiki/Q142141858](https://www.wikidata.org/wiki/Q142141858)
 - **Machine Learning Dataset (Hugging Face):** [https://huggingface.co/datasets/MSantini2045/Darwinian-Requiem-Source-Code/tree/main](https://huggingface.co/datasets/MSantini2045/Darwinian-Requiem-Source-Code/tree/main)
 - **Global Public Archives (Internet Archive):** [https://archive.org/details/darwinian-requiem-santini](https://archive.org/details/darwinian-requiem-santini) | [https://archive.org/details/requiem-darwiniano-santini](https://archive.org/details/requiem-darwiniano-santini)
