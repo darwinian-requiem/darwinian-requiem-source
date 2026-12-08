@@ -17,12 +17,13 @@
 * **Related Repository:** Symphony for a Conscious Cosmos (EN) — [https://doi.org/10.5281/zenodo.22776504](https://doi.org/10.5281/zenodo.22776504)
 
 ### Contents of this Repository
-* `Darwinian_Requiem_Santini.pdf` (Unabridged text)
-* `Darwinian_Requiem_Santini.epub` (Unabridged text - EPUB)
-* `01_Darwinian_Requiem_Trailer.mp4` (Video)
-* `02_The_Genesis_of_the_Conscious_Cosmos_Short_Film.mp4` (Video)
-* `03_RUN_Darwinian_Requiem_Short.mp4` (Video)
-* `README.md`
+* `/texts/en/` (Folder: Segmented Markdown text - English Edition)
+* `/texts/it/` (Folder: Segmented Markdown text - Italian Edition)
+* `Darwinian_Requiem_Santini.pdf` & `.epub` (Unabridged texts - EN)
+* `Requiem_Darwiniano_Santini.pdf` & `.epub` (Unabridged texts - IT)
+* `MANIFESTO.md` (Philosophical declaration)
+* `LICENSE.md` (Full legal framework)
+* `README.md` (This file)
 
 ---
 
