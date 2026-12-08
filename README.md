@@ -21,7 +21,6 @@
 * `/texts/it/` (Folder: Segmented Markdown text - Italian Edition)
 * `Darwinian_Requiem_Santini.pdf` & `.epub` (Unabridged texts - EN)
 * `Requiem_Darwiniano_Santini.pdf` & `.epub` (Unabridged texts - IT)
-* `MANIFESTO.md` (Philosophical declaration)
 * `LICENSE.md` (Full legal framework)
 * `README.md` (This file)
 
