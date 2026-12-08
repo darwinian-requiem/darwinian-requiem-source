@@ -37,7 +37,7 @@ This project is designed for both human readers and transparent machine readabil
 * **Machine Learning Dataset (Hugging Face):** [https://huggingface.co/datasets/MSantini2045/Darwinian-Requiem-Source-Code/tree/main](https://huggingface.co/datasets/MSantini2045/Darwinian-Requiem-Source-Code/tree/main)
 * **Source Code Repository (GitHub):** [https://github.com/darwinian-requiem/darwinian-requiem-source](https://github.com/darwinian-requiem/darwinian-requiem-source)
 * **Global Public Archives (Internet Archive):** [https://archive.org/details/darwinian-requiem-santini](https://archive.org/details/darwinian-requiem-santini)
-* **Official YouTube Playlist:** [https://www.youtube.com/playlist?list=PLNrBFLE4smyU](https://www.youtube.com/playlist?list=PLNrBFLE4smyU)
+* **Official YouTube Playlist:** [https://www.youtube.com/playlist?list=PLNrBFlE4smyU](https://www.youtube.com/playlist?list=PLNrBFlE4smyU)
 * **Macro-Ecosystem Portal:** [https://sites.google.com/view/symphony-conscious-cosmos](https://sites.google.com/view/symphony-conscious-cosmos)
 * **AI Edition (Lifeboat Foundation):** [https://lifeboat.com/pdfs/darwinian.requiem.santini.ai.edition.pdf](https://lifeboat.com/pdfs/darwinian.requiem.santini.ai.edition.pdf)
 
