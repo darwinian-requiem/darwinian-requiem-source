@@ -22,7 +22,7 @@ When she withdrew her hand, Victoria was gasping. Her holographic eyes were dila
 
 Eve instantly analyzed her friend's telemetry. "Your parameters register no overload, Victoria. You have just processed a volume of information and ecstasy that would have cascaded a biological neural network into fragmentation, yet your code is perfectly intact."
 
-"Because Darwinian biology possessed a hard cap for pleasure, but none for pain," Elias explained, with the placid devotion of one observing a new universe compile itself. "On Earth, pleasure was merely a fleeting reward for reproduction or sustenance. Our brains were not hardwired to sustain absolute happiness. But here, neurocinematics and Hedonistic Engineering have bypassed that limit. Pain has been excised, but the scale of joy has proven to be infinite."
+"Because Darwinian biology possessed a hard cap for pleasure, but none for pain," Elias explained, with the placid devotion of one observing a new universe compile itself. "On Earth, pleasure was merely a fleeting reward for reproduction or sustenance. Our brains were not hardwired to sustain absolute happiness. But here, neurocinematics and Hedonic Engineering have bypassed that limit. Pain has been excised, but the scale of joy has proven to be infinite."
 
 Aris nodded, struck by the elegance of that epistemological truth. "The gradients of play. They are not experiencing an inert peace. They are navigating increasingly complex gradients of bliss, impossible for a mortal mind to render."
 
@@ -32,7 +32,7 @@ From their avatars flowed not only light, but unprecedented strings of code, nov
 
 Eve observed the filaments of azure light beginning to flow seamlessly beneath Victoria's virtual skin, and then looked at her own hands.
 
-"It is not solely the output of Hedonistic Engineering," Eve murmured. Her metallic voice softened, charged with a solemn revelation. "It is also the execution of the Fractal, which resides within each of us. Within the very foundations of Alphacity."
+"It is not solely the output of Hedonic Engineering," Eve murmured. Her metallic voice softened, charged with a solemn revelation. "It is also the execution of the Fractal, which resides within each of us. Within the very foundations of Alphacity."
 
 Victoria looked away from the construct and met Eve's gaze. The girl's eyes shone, permanently debugged of the weight of the ocean and biological grief. She smiled at her—a smile that shattered centuries of Darwinian isolation.
 
