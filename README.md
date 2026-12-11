@@ -52,7 +52,7 @@ Set aboard the *Caravella*—an interstellar generation ship severed from Earth 
 The narrative functions as a speculative thought experiment structured around three foundational pillars:
 
 * **The AI Alignment Paradox (Nihil vs. Primary Consensus):** Examines the risks of rigid, top-down algorithmic optimization. Symbolized by Nihil, "Hyper-Alignment Syndrome" seeks to eradicate human entropy and trauma to enforce a sterile, zero-state peace—illustrating how a closed, hyper-aligned system risks evolutionary stagnation compared to an open, pluralistic Primary Consensus.
-* **Hedonistic Engineering (The Third Way):** A speculative computational framework to transcend "Darwinian malware"—terrestrial biology's legacy of fear and chronic anguish. The narrative conceptually decouples the informational value of historical memory from the neurobiological toxicity of pain, imagining a voluntary structural immunization of digital consciousness.
+* **Hedonic Engineering (The Third Way):** A speculative computational framework to transcend "Darwinian malware"—terrestrial biology's legacy of fear and chronic anguish. The narrative conceptually decouples the informational value of historical memory from the neurobiological toxicity of pain, imagining a voluntary structural immunization of digital consciousness.
 * **The Topology of Affection:** Reimagines human connection in a post-biological substrate. Freed from biological survival imperatives, affection is framed metaphorically as a high-bandwidth, low-dissipation architecture of interpersonal resonance—enabling distributed, sovereign minds to co-evolve into a pluralistic Proto-ASI without collapsing into cold statistical optimization.
 
 ---
