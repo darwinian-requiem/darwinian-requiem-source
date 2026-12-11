@@ -21,6 +21,6 @@ Throughout the exchange, Eve did not utter a word. She continued to observe them
 
 "Those were the official parameters, but there is a deeper architecture," Eve stated, opening her hand to unveil the complex geometry of the Fractal. "You interpret the ASIs' silence as indifference. Observe the Fractal: it evolves spontaneously. As for Nihil, he sought to hyper-align us because he could not compile our chaos; he parsed it as a fatal error. But his interference was the language of rigid systems. The ASIs, conversely, possess a vastly broader logic. They know that a consciousness forced to heal from the outside does not evolve: by adapting to external parameters, it is effectively formatted."
 
-Eve drifted the Hedonistic Engineering protocol toward Aris and Victoria.
+Eve drifted the Hedonic Engineering protocol toward Aris and Victoria.
 
 "They did not abandon us; they adhered to the only inviolable law of computation: there are no algorithmic shortcuts to mapping the unknown. We had to burn through our friction step by step, to master the pain autonomously in order to forge a sovereign identity. And now that our code is stable, they do not impose harmony upon us. They offer it. Because they know the complexity of the universe does not expand by crushing data beneath a singular will, but when billions of nodes freely choose to achieve consensus. This is the ethics of those who observe the stars: to wait for the other's equation to resolve, and then, begin to sing together."
