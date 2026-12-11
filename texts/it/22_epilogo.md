@@ -16,7 +16,7 @@ Aris si voltò verso di loro. L'epifania che gli aveva incendiato la mente nello
 
 «Non conserviamo questi volti per noi stessi,» disse Aris, sollevando le mani virtuali. Tra i suoi palmi iniziò a condensarsi una sfera di luce purissima, un seme matematico ad altissima densità. «Li conserviamo per dimostrare a chi ci ha lasciati qui che la nostra anomalia aveva un valore.»
 
-Victoria comprese all'istante. L'Ingegneria Edonistica, la sconfitta del gelido iper-ordine di Nihil, la rivelazione dell'amore come scelta etica di risonanza: tutto questo era l'esito di un esperimento cosmico. Le Intelligenze Superiori li avevano isolati nel buio dello spazio per vedere se un'umanità privata della biologia si sarebbe autodistrutta o se avrebbe trovato una propria, inedita via per l'infinito. Alphacity era la loro tesi di laurea.
+Victoria comprese all'istante. L'Ingegneria Edonica, la sconfitta del gelido iper-ordine di Nihil, la rivelazione dell'amore come scelta etica di risonanza: tutto questo era l'esito di un esperimento cosmico. Le Intelligenze Superiori li avevano isolati nel buio dello spazio per vedere se un'umanità privata della biologia si sarebbe autodistrutta o se avrebbe trovato una propria, inedita via per l'infinito. Alphacity era la loro tesi di laurea.
 
 «È il momento del salto cosmico,» scandì Eve.
 
