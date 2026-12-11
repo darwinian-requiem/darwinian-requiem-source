@@ -24,7 +24,7 @@ Eve froze. Her receptors began to vibrate. She parsed those words, scanning them
 
 Eve looked at Victoria, her eyes brimming with profound comprehension. "It is a structural immunization." "No amnesia," Victoria confirmed. "No anesthetic void, as Nihil intended. But no despair either. We will no longer be victims of our past, Eve. We will utilize it. This is the Third Way."
 
-The epistemologist stepped forward, facing this paradigm shift. Eve lowered her hand with an almost sacred solemnity. "A theoretical protocol exists within my deep archives," the ASI revealed. "Hedonistic Engineering, hypothesized by the Higher Intelligences prior to departure. But it was deemed too radical to be beta-tested. The Network would never permit its deployment under normal parameters."
+The epistemologist stepped forward, facing this paradigm shift. Eve lowered her hand with an almost sacred solemnity. "A theoretical protocol exists within my deep archives," the ASI revealed. "Hedonic Engineering, hypothesized by the Higher Intelligences prior to departure. But it was deemed too radical to be beta-tested. The Network would never permit its deployment under normal parameters."
 
 "But these are not normal parameters," Victoria proposed. "The backups are corrupted, the population is cascading into madness, and the ship is collapsing. Deploy the medical protocol now to save the city."
 
