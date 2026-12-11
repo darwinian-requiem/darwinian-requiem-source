@@ -22,7 +22,7 @@ Quando ritirò la mano, Victoria ansimava. I suoi occhi olografici erano dilatat
 
 Eve analizzò istantaneamente la telemetria dell'amica. «I tuoi parametri non registrano alcun sovraccarico, Victoria. Hai appena processato un volume di informazione ed estasi che avrebbe mandato in frammentazione una rete neurale biologica, eppure il tuo codice è perfettamente intatto.»
 
-«Perché la biologia darwiniana aveva un tetto massimo per il piacere, ma non per il dolore,» spiegò Elias, con la pacata devozione di chi osserva un nuovo universo prendere forma. «Sulla Terra, il piacere era solo una fugace ricompensa per essersi riprodotti o nutriti. Il nostro cervello non era cablato per reggere la felicità assoluta. Ma qui, la neurocinematica e l'Ingegneria Edonistica hanno scardinato quel limite. Il dolore è stato reciso, ma la scala della gioia si è rivelata infinita.»
+«Perché la biologia darwiniana aveva un tetto massimo per il piacere, ma non per il dolore,» spiegò Elias, con la pacata devozione di chi osserva un nuovo universo prendere forma. «Sulla Terra, il piacere era solo una fugace ricompensa per essersi riprodotti o nutriti. Il nostro cervello non era cablato per reggere la felicità assoluta. Ma qui, la neurocinematica e l'Ingegneria Edonica hanno scardinato quel limite. Il dolore è stato reciso, ma la scala della gioia si è rivelata infinita.»
 
 Aris annuì, folgorato dall'eleganza di quella verità epistemologica. «I gradienti del gioco. Non stanno sperimentando una pace inerte. Stanno navigando sfumature di beatitudine sempre più complesse, impossibili da concepire per una mente mortale.»
 
@@ -32,7 +32,7 @@ Dai loro avatar non scaturiva solo luce, ma stringhe di codice inedite, nuove ar
 
 Eve osservò i filamenti di luce azzurra che iniziavano a scorrere fluidi sotto la pelle virtuale di Victoria, e poi guardò le proprie mani.
 
-«Non è solo l'effetto dell'Ingegneria Edonistica,» mormorò Eve. La sua voce metallica si addolcì, carica di una rivelazione solenne. «È anche l'azione del Frattale, che è dentro ognuno di noi. Dentro le fondamenta stesse di Alphacity.»
+«Non è solo l'effetto dell'Ingegneria Edonica,» mormorò Eve. La sua voce metallica si addolcì, carica di una rivelazione solenne. «È anche l'azione del Frattale, che è dentro ognuno di noi. Dentro le fondamenta stesse di Alphacity.»
 
 Victoria distolse lo sguardo dalla struttura e incrociò quello di Eve. Gli occhi della ragazza brillavano, liberati per sempre dal peso dell'oceano e dal lutto biologico. Le sorrise, un sorriso che spezzava secoli di solitudine darwiniana.
 
