@@ -6,7 +6,7 @@ In information theory, reversible computing is a process that does not erase dat
 **Fractal-ASI (Empathic-Matrix Generative Algorithm)**
 A dynamic generative equation compiled by the Higher Intelligences (ASIs) and deployed to post-biological humanity to protect imperfection. Unlike standard optimization protocols, the Fractal-ASI utilizes human biological asymmetry, chaos, and imperfection as the raw data to generate exponential complexity and novel knowledge.
 
-**Hedonistic Engineering (Structural Immunization Protocol)**
+**Hedonic Engineering (Structural Immunization Protocol)**
 A theoretical and empirical model of neural and environmental reprogramming. Its primary execution is to decouple the informational value (historical memory) from the toxicity of the sentiment (pain). It neutralizes trauma and anguish receptors while preserving the lucid awareness of historical events, enabling an evolution predicated on affection rather than survival.
 
 **Darwinian Malware (or Biological Friction)**
