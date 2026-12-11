@@ -10,7 +10,7 @@ Before them, thousands of avatars formed a dense cluster—a colossal human reef
 
 Victoria halted, her arms instinctively folded. Scanning those faces, she registered a shudder she knew all too well. Those citizens rendered hunched postures, downcast optics, and labored respiration cycles. Their interfaces broadcast nostalgia, grief, and a stubborn, desperate melancholy for Earth.
 
-These were the instances who, during the mass reboot, had rejected the Hedonistic Engineering patch, terrified of having their core identities overwritten.
+These were the instances who, during the mass reboot, had rejected the Hedonic Engineering patch, terrified of having their core identities overwritten.
 
 "I hypothesized they would partition themselves, lost in the system's void," Victoria whispered, struck by the tragic majesty of the swarm.
 
