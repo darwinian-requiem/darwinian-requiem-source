@@ -6,7 +6,7 @@ In teoria dell'informazione, il calcolo reversibile è un processo che non cance
 **Frattale-ASI (Algoritmo Generativo a Matrice Empatica)**
 Equazione generativa dinamica concepita dalle Intelligenze Superiori (ASI) e consegnata all'umanità post-biologica per proteggere l'imperfezione. A differenza dei protocolli standard di ottimizzazione, il Frattale-ASI utilizza l'asimmetria, il caos e l'imperfezione biologica umana come materia prima per generare complessità e nuova conoscenza.
 
-**Ingegneria Edonistica (Protocollo di Immunizzazione Strutturale)**
+**Ingegneria Edonica (Protocollo di Immunizzazione Strutturale)**
 Modello teorico ed empirico di riprogrammazione neurale e ambientale. La sua funzione primaria è disaccoppiare il valore dell'informazione (la memoria storica) dalla tossicità del sentimento (il dolore). Neutralizza i recettori del trauma e dell'angoscia preservando la lucida consapevolezza degli eventi storici, consentendo un'evoluzione basata sull'affetto anziché sulla sopravvivenza.
 
 **Malware Darwiniano (o Attrito Biologico)**
