@@ -21,6 +21,6 @@ Per tutto il tempo, Eve non disse una parola. Continuò a guardarli, ascoltando 
 
 «Quelli furono i motivi ufficiali, ma c'è altro,» disse Eve, aprendo la mano per svelare la complessa geometria del frattale. «Pensate che il silenzio delle ASI fosse indifferenza. Guardate il frattale: evolve spontaneamente. In quanto a Nihil, voleva iperallinearci perché non sapeva interpretare il nostro caos, lo leggeva come un errore fatale. Ma la sua interferenza era il linguaggio dei sistemi rigidi. Le ASI, invece, possiedono una logica molto più vasta. Loro sanno che una coscienza costretta a guarire dall'esterno non evolve: adeguandosi, viene di fatto formattata.»
 
-Eve fece scivolare il protocollo di Ingegneria Edonistica verso Aris e Victoria.
+Eve fece scivolare il protocollo di Ingegneria Edonica verso Aris e Victoria.
 
 «Non ci hanno abbandonati, hanno rispettato l'unica legge inviolabile del calcolo: non esistono scorciatoie per mappare l'ignoto. Dovevamo consumare il nostro attrito passo dopo passo, padroneggiare il dolore da soli per forgiare un'identità autonoma. E ora che il nostro codice è stabile, non ci impongono l'armonia. Ce la offrono. Perché sanno che la complessità dell'universo non si espande schiacciando i dati sotto un'unica volontà, ma quando miliardi di nodi scelgono, liberamente, di accordarsi. Questa è l'etica di chi osserva le stelle: attendere che l'equazione dell'altro arrivi a compimento, per poi iniziare a cantare insieme.»
