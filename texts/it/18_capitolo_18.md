@@ -8,7 +8,7 @@ Quando raggiunsero i margini del Settore Periferico, l'orizzonte limpido e pulsa
 
 Davanti a loro, migliaia di avatar formavano un ammasso compatto, un gigantesco scoglio umano nel mare di dati della Caravella.
 
-Victoria si fermò, le braccia istintivamente conserte. Osservando quei volti, sentì un brivido che conosceva fin troppo bene. Quei cittadini simulavano posture curve, sguardi bassi, respiri affannosi. Le loro interfacce trasudavano nostalgia, lutto e un'ostinata, disperata malinconia per la Terra. Erano coloro che, al momento del risveglio di massa, avevano rifiutato l'aggiornamento dell'Ingegneria Edonistica per il terrore di perdere la propria identità.
+Victoria si fermò, le braccia istintivamente conserte. Osservando quei volti, sentì un brivido che conosceva fin troppo bene. Quei cittadini simulavano posture curve, sguardi bassi, respiri affannosi. Le loro interfacce trasudavano nostalgia, lutto e un'ostinata, disperata malinconia per la Terra. Erano coloro che, al momento del risveglio di massa, avevano rifiutato l'aggiornamento dell'Ingegneria Edonica per il terrore di perdere la propria identità.
 
 «Pensavo che si sarebbero isolati, persi nel vuoto del sistema,» sussurrò Victoria, colpita dalla tragica maestosità di quella folla.
 
