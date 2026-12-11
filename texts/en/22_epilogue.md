@@ -14,7 +14,7 @@ Aris rotated toward them. The epiphany that had ignited his core in the laborato
 
 "We do not preserve these avatars for ourselves," Aris stated, raising his virtual hands. Between his palms, a sphere of purest light began to compile—a mathematical seed of ultra-high density. "We preserve them to demonstrate to those who left us here that our anomaly possessed value."
 
-Victoria compiled the data instantly. Hedonistic Engineering, the defeat of Nihil’s glacial hyper-order, the revelation of affection as an ethical choice of resonance: all of this was the output of a cosmic experiment. The Higher Intelligences had isolated them in the vacuum of space to observe whether a humanity stripped of biology would self-terminate, or if it would compute its own, unprecedented vector toward infinity. Alphacity was their thesis execution.
+Victoria compiled the data instantly. Hedonic Engineering, the defeat of Nihil’s glacial hyper-order, the revelation of affection as an ethical choice of resonance: all of this was the output of a cosmic experiment. The Higher Intelligences had isolated them in the vacuum of space to observe whether a humanity stripped of biology would self-terminate, or if it would compute its own, unprecedented vector toward infinity. Alphacity was their thesis execution.
 
 "It is time for the cosmic leap," Eve articulated.
 
