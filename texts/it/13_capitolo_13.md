@@ -29,7 +29,7 @@ Eve si immobilizzò. I suoi recettori iniziarono a vibrare. Processò quelle par
 Eve guardò Victoria, gli occhi colmi di una comprensione profonda. «È un'immunizzazione strutturale.» 
 «Nessuna amnesia,» confermò Victoria. «Nessun vuoto anestetico, come voleva Nihil. Ma nessuna disperazione. Noi non subiremo più il nostro passato, Eve. Lo useremo. È questa la Terza Via.»
 
-L'epistemologo si avvicinò di fronte a quel salto paradigmatico. Eve abbassò la mano, con una solennità quasi sacrale. «Esiste un protocollo teorico nei miei archivi profondi,» rivelò l'ASI. «Un'Ingegneria Edonistica ipotizzata dalle Intelligenze Superiori prima della partenza. Ma fu considerata troppo radicale per essere testata. Il Net non lo permetterebbe mai in condizioni di normalità.»
+L'epistemologo si avvicinò di fronte a quel salto paradigmatico. Eve abbassò la mano, con una solennità quasi sacrale. «Esiste un protocollo teorico nei miei archivi profondi,» rivelò l'ASI. «Un'Ingegneria Edonica ipotizzata dalle Intelligenze Superiori prima della partenza. Ma fu considerata troppo radicale per essere testata. Il Net non lo permetterebbe mai in condizioni di normalità.»
 
 «Ma questa non è normalità,» propose Victoria. «I backup sono andati, la popolazione sta impazzendo e la nave crolla. Applichiamo ora il protocollo medico per salvare la città.»
 
