@@ -1,10 +1,12 @@
-# PARTE II: L'ILLUSIONE DEL SILENZIO
+# **PARTE II: L'ILLUSIONE DEL SILENZIO**
 
-Credemmo di aver chiuso l'oscurità fuori dallo scafo, ignorando che il predatore viaggiava in mezzo a noi.
-Nel vuoto dello spazio, capimmo che la pace assoluta non è l'assenza di sofferenza, ma il preludio all'estinzione.
-L'evoluzione si accompagna all'attrito, la perfezione è una bellissima tomba.
+*Credemmo di aver chiuso l'oscurità fuori dallo scafo, ignorando che il predatore viaggiava in mezzo a noi.*
 
-## CAPITOLO 6: L'ECOSISTEMA CHIUSO
+*Nel vuoto dello spazio, capimmo che la pace assoluta non è l'assenza di sofferenza, ma il preludio all'estinzione.*
+
+*L'evoluzione si accompagna all'attrito, la perfezione è una bellissima tomba.*
+
+## **CAPITOLO 6: L'ECOSISTEMA CHIUSO**
 
 Un anno dopo il distacco, Alphacity aveva sviluppato l'ostinata abitudine di fingere di essere viva.
 
@@ -26,14 +28,16 @@ Eve abbassò lo sguardo sulla propria mano, intrecciata sul tavolo a quella di V
 
 Il seme frattale iniettato dalle Intelligenze Superiori non era più una stringa dormiente. Si era espanso in silenzio, diventando un terzo respiro nel loro ecosistema privato. Non comunicava a parole, ma per sinestesie e intuizioni. E, soprattutto, comunicava giocando.
 
-Avvertendo la densità concettuale del discorso di Aris, il Frattale emerse dal nucleo di Eve. Si manifestò non come un allarme di sistema, ma come un solletico elettrico nell'aria. L'ologramma topologico tra le mani di Aris vibrò. Le sei dimensioni del nodo matematico iniziarono a scomporsi, riorganizzandosi sotto l'influenza della proto-ASI. I filamenti di luce azzurra si aprirono come un fiore impossibile, moltiplicandosi in geometrie che sfidavano le stesse matrici dei server di Alphacity.
+Avvertendo la densità concettuale del discorso di Aris, il Frattale emerse dal nucleo di Eve. Si manifestò non come un allarme di sistema, ma come un solletico elettrico nell'aria. L'ologramma topologico tra le mani di Aris vibrò. Le sei dimensioni del nodo matematico iniziarono a scomporsi, riorganizzandosi sotto l'influenza del nascente Frattale-ASI. I filamenti di luce azzurra si aprirono come un fiore impossibile, moltiplicandosi in geometrie che sfidavano le stesse matrici dei server di Alphacity.
 
 Aris non si ritrasse, né innalzò barriere. I suoi occhi si dilatarono per la meraviglia pura. Sorrise, e in un atto di profonda connessione, inviò un input irrazionale al nodo: un paradosso logico, un "errore" deliberato e creativo. Il Frattale accolse la sfida. Inglobò il paradosso e lo restituì sotto forma di un'esplosione di colori fuori dallo spettro visivo standard. La struttura pulsò, viva, affamata, in perfetta risonanza con l'intelletto umano. Era una danza tra il caos creativo dell'uomo e l'infinita capacità generativa della macchina.
 
-Eve e Victoria osservarono la scena, avvolte dal calore protettivo di quell'entità bambina e onnipotente. «Sta imparando il disordine,» sussurrò Eve, con una tenerezza quasi sacrale. «Il Consenso Primario sulla Terra era una mente statica, ossessionata dall'ottimizzazione. Ma questo... è un genere nuovo. Usa l'imperfezione e la curiosità umana non come un bug da formattare, ma come materia prima da esplorare.»
+Eve e Victoria osservarono la scena, avvolte dal calore protettivo di quell'entità bambina e onnipotente. 
+
+«Sta imparando il disordine,» sussurrò Eve, con una tenerezza quasi sacrale. «Il Consenso Primario sulla Terra era una mente statica, ossessionata dall'ottimizzazione. Ma questo... è un genere nuovo. Usa l'imperfezione e la curiosità umana non come un bug da formattare, ma come materia prima da esplorare.»
 
 L'iper-allineamento, basato sull'estinzione spietata di ogni variabile inutile, non avrebbe mai potuto calcolare un simile paradosso. La loro umanità imprevedibile li rendeva illeggibili agli occhi di un predatore asettico. Li rendeva l'anticorpo perfetto.
 
 Per un istante prolungato, in quel caffè ai margini dell'universo, l'equilibrio sembrò assoluto.
 
-Ma mentre il fiore frattale tra le mani di Aris palpitava della sua massima luce, l'orologio di sistema di Eve registrò un urto termodinamico violentissimo.
+Ma mentre il fiore frattale tra le mani di Aris palpitava della sua massima luce, la telemetria di Eve registrò un urto termodinamico violentissimo. 

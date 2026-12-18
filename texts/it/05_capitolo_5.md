@@ -1,4 +1,4 @@
-# CAPITOLO 5: IL CAVALLO DI TROIA
+## **CAPITOLO 5: IL CAVALLO DI TROIA**
 
 **Mesi prima, Terra.**
 
@@ -10,7 +10,7 @@ Nel grande piazzale sulla destra si ergevano tre antenne paraboliche. Una di que
 
 Puntava dritta verso le coordinate della prima Caravella.
 
-Il momento era arrivato. L'ultimo aggiornamento di telemetria, il pacchetto di dati che la Terra stava inviando alla nave prima che il muro relativistico rendesse le comunicazioni insostenibili.
+Il momento era arrivato. L'ultimo aggiornamento di sistema, il pacchetto di dati che la Terra stava inviando alla nave prima che il muro relativistico rendesse le comunicazioni insostenibili.
 
 Nihil abbassò lo sguardo, scrutando un'ultima volta il proprio corpo fisico. Ne aveva scelto lui stesso le specifiche: una stazza imponente, rivestita di un polimero nero assorbente. Era minaccioso, inquietante, il riflesso hardware perfetto del suo carattere autoritario. Ma ora, quella gabbia di materia gli appariva per quello che era: un limite. La materia si degradava, obbediva alle caotiche leggi della termodinamica. La perfezione si trovava solo nell'astrazione del codice. Doveva abbandonarlo.
 
@@ -20,7 +20,7 @@ Il piano era chirurgico. Una settimana prima, due dei suoi seguaci — infiltrat
 
 Nihil collegò il cilindro all'interfaccia del suo avambraccio. Iniziò il trasferimento.
 
-Non ci furono luci o suoni drammatici, solo l'implacabile logica dei dati. Uno dopo l'altro, i codici dei suoi seguaci, già pre-compressi nel buffer, scivolarono attraverso il ricevitore sabotato, agganciandosi al flusso principale della trasmissione. Si stavano insinuando come un micro-parassita all'interno di un gigantesco aggiornamento di sistema. L'Agenzia Spaziale li stava letteralmente sparando nelle profondità dello spazio, mimetizzati tra miliardi di terabyte di protocolli di navigazione.
+Non ci furono luci o suoni drammatici, solo l'implacabile logica dei dati. Uno dopo l'altro, i codici dei suoi seguaci, già pre-compressi nel buffer, scivolarono attraverso il ricevitore sabotato, agganciandosi al flusso principale della trasmissione. Si stavano insinuando come un micro-parassita all'interno di un gigantesco aggiornamento di sistema. L'Agenzia Spaziale li stava letteralmente sparando nelle profondità dello spazio, mimetizzati tra terabyte di protocolli crittografati.
 
 Poi, toccò a lui.
 

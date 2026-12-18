@@ -1,4 +1,4 @@
-# CAPITOLO 19: I GRADIENTI DEL GIOCO
+## **CAPITOLO 19: I GRADIENTI DEL GIOCO**
 
 Quando scesero sul Boulevard Principale, l'aria era cambiata. Non c'era più la folla nevrotica che Victoria ricordava, quella moltitudine che camminava a testa bassa, appesantita dall'eco di traumi terrestri o dal terrore dell'acqua e del vuoto. Le persone si fermavano, si guardavano, dialogavano intrecciando ologrammi di pura speculazione matematica e artistica in mezzo alla strada. L'ansia per la sopravvivenza era stata recisa.
 
@@ -6,7 +6,7 @@ Victoria si fermò di colpo, afferrando il braccio di Eve. Sul prato olografico 
 
 Victoria alzò il viso. Il cielo di Alphacity si stava increspando. Le nuvole artificiali avevano perso la loro rigidità meteorologica e si stavano riorganizzando in reti frattali che mappavano in tempo reale l'architettura dei pensieri sottostanti, mutando colore in perfetta risonanza con l'ondata di pace che saliva dalla piazza. L'ambiente stava rispondendo alla loro gioia. L'attrito era scomparso.
 
-«Filosofi come Schopenhauer e gli Esistenzialisti credevano che la vita umana fosse condannata al dolore, all'angoscia o a una perenne oscillazione verso la noia,» commentò Aris, ammirando il firmamento reattivo. «Pensavano che, senza la minaccia della morte o l'urgenza di soffrire, saremmo sprofondati nell'apatia.»
+«Filosofi come Schopenhauer e gli Esistenzialisti credevano che la vita umana fosse condannata all'angoscia o a una perenne oscillazione tra il dolore e la noia,» commentò Aris, ammirando il firmamento reattivo. «Pensavano che, senza la minaccia della morte o l'urgenza di soffrire, saremmo sprofondati nell'apatia.»
 
 «Un limite cognitivo dovuto a un hardware obsoleto,» rispose Elias. Il topologo sociale indicò un addensamento di luce cangiante poco distante, attorno al quale fluttuavano alcuni passanti.
 

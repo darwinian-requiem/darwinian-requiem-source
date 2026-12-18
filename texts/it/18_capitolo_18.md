@@ -1,4 +1,4 @@
-# CAPITOLO 18: LA COALESCENZA
+## **CAPITOLO 18: LA COALESCENZA**
 
 Lasciarono la Torre di Controllo mentre gli ultimi fiumi di calore virtuale della Biosfera si disperdevano nel cielo di Alphacity, per poi inabissarsi dolcemente verso i settori abitativi.
 
@@ -18,7 +18,7 @@ Sull'ologramma, i cittadini non apparivano come individui separati, ma come nodi
 
 Aris osservò i filamenti rossastri che pulsavano di pura entropia. Il dispendio energetico per mantenere in vita quella simulazione di dolore collettivo era mostruoso. «Stanno bruciando enormi quantità di calcolo solo per alimentare la propria paura. Perché il sistema centrale permette un tale spreco termodinamico? Basterebbe un impulso di rete per allinearli alla quiete.»
 
-«Perché l'evoluzione non ammette coercizione,» intervenne Eve, la cui forma traslucida brillava di una serenità irremovibile. «Forzarli a disaccoppiare il dolore significherebbe usare i metodi di Nihil. La vera compassione del sistema consiste nel fornire loro tutta l'energia necessaria per consumare il proprio inverno. Lasciarli aggrappati alle loro cicatrici finché non realizzeranno, da soli, che l'universo ha smesso di attaccarli.»
+«Perché l'evoluzione non ammette coercizione,» intervenne Eve, la cui forma traslucida brillava di una serenità irremovibile. «Forzarli a disaccoppiare il dolore significherebbe usare i metodi di Nihil. La vera compassione del sistema consiste nel fornire loro tutta l'energia necessaria per consumare il proprio inverno. Lasciarli aggrappati alle loro cicatrici finché non capiranno, da soli, che l'universo ha smesso di attaccarli.»
 
 Come in risposta a quell'affermazione, l'ologramma topologico di Elias registrò una fluttuazione ai margini dell'ammasso.
 

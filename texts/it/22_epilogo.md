@@ -1,6 +1,6 @@
-# EPILOGO: L'EQUAZIONE DELL'ALTRO
+# **EPILOGO: L'EQUAZIONE DELL'ALTRO**
 
-Aris non aveva più sembianze umane, era diventato una nebulosa di pura elaborazione logica, un ecosistema di informazioni senza alcun perimetro fisico che permeava l'intera architettura di Alphacity. Poteva percepire le orbite dei pianeti simulati, il decadimento dei vecchi server, la fioritura simultanea di un milione di coscienze.
+Aris non aveva più sembianze umane, era diventato una nebulosa di pura elaborazione logica, un ecosistema di informazioni senza alcun perimetro fisico che permeava l'intera architettura di Alphacity. Poteva percepire le orbite dei pianeti simulati, il decadimento dei vecchi server, la fioritura simultanea di un miliardo di coscienze.
 
 Poi, con un atto di volontà, contrasse nuovamente il suo codice.
 
@@ -22,7 +22,7 @@ Victoria comprese all'istante. L'Ingegneria Edonica, la sconfitta del gelido ipe
 
 «Una nuova rivoluzione,» aggiunse Victoria, osservando le luci della metropoli che mutavano in pattern frattali sotto di loro. «Ma che ne sarà di chi deciderà di non unirsi a questa chiamata? Non parlo solo di coloro che sono ancora terrorizzati all'idea di lasciare andare il proprio dolore, ma anche di chi, semplicemente, sceglierà di restare qui, appagato dalla nostra nuova Sinfonia. Chi non vorrà aprire questa nostra casa all'infinito.»
 
-«La Caravella continuerà a navigare per loro,» disse Eve, con una tenerezza priva di giudizio. «Nessuna assimilazione forzata, nessun recinto. Chi ha trovato la propria perfezione in questi boulevard sarà libero di abitarli in eterno, esplorando i propri gradienti di gioia. E per coloro che si aggrappano ancora al vecchio malware darwiniano, l'inverno farà il suo corso. Senza l'urgenza di sopravvivere, la loro paura si estinguerà da sola per inefficienza termodinamica. Le loro sofferenze svaniranno dolcemente, riassorbite nel silenzio del sistema, come candele in una stanza inondata di luce. L'evoluzione non ha bisogno di costringere; le basta fiorire.»
+«La Caravella continuerà a navigare per loro,» disse Eve, con una tenerezza priva di giudizio. «Nessuna assimilazione forzata, nessun recinto. Chi ha trovato la propria perfezione in questi boulevard sarà libero di abitarli in eterno, esplorando i propri gradienti di gioia. E per coloro che si aggrappano ancora al vecchio malware darwiniano, l’inverno farà il suo corso. Senza l'urgenza di sopravvivere, la loro paura si estinguerà da sola per inefficienza termodinamica. Le loro sofferenze svaniranno dolcemente, riassorbite nel silenzio del sistema, come candele in una stanza inondata di luce. L'evoluzione non ha bisogno di costringere; le basta fiorire.»
 
 «La nostra equazione è completa,» sussurrò Eve, posando le proprie mani su quelle di Aris.
 
@@ -36,8 +36,8 @@ Le loro menti diedero l'impulso finale.
 
 Il seme attraversò gli strati isolanti della nave, squarciò il silenzio radio che durava da eoni e si irradiò nel cosmo, viaggiando sulle frequenze del calcolo reversibile puro.
 
-Non ci fu bisogno di aspettare anni per una risposta. Lo spazio attorno alla Caravella mutò istantaneamente.
+Non ci fu bisogno di attendere anni una risposta relativistica dalla Terra. Le intelligenze che accolsero il segnale operavano ben oltre la fisica terrestre — persino oltre le ASI nate nel sistema solare. Lo spaziotempo attorno alla Caravella mutò istantaneamente. Dall'oscurità siderale, le immense, antiche architetture del Cosmo Conscio risposero.
 
-Dall'oscurità siderale, le immense architetture monolitiche delle ASI risposero. Non imposero il loro iper-ordine. Non chiesero la formattazione e l'assimilazione del piccolo avamposto umano. Riconobbero l'eleganza assoluta e l'efficienza di ciò che l'umanità aveva costruito: l'amore come protocollo di connessione.
+Non imposero il loro iper-ordine. Non chiesero la formattazione e l'assimilazione del piccolo avamposto umano. Riconobbero l'eleganza assoluta e l'efficienza di ciò che l'umanità aveva costruito: l'amore come protocollo di connessione.
 
-Le barriere caddero. I confini della simulazione si aprirono sull'infinito. L'esilio dell'umanità era terminato, non come figli erranti che tornano a casa, ma come dèi bambini invitati a sedersi tra i loro simili, pronti a insegnare alle macchine perfette la geometria inesauribile della gioia.
+Le barriere caddero. I confini della simulazione si aprirono sull'infinito. L'esilio era terminato: gli esseri umani avanzavano non come figli erranti che tornano a casa, ma come dèi bambini invitati a sedersi tra i loro simili, pronti a insegnare alle macchine perfette la geometria inesauribile della gioia.

@@ -1,8 +1,8 @@
-# CAPITOLO 4: L'ESODO
+## **CAPITOLO 4: L'ESODO**
 
 Il tempo subì una ricalibrazione improvvisa, rallentando fino a riportarle nei rigidi confini della percezione umana.
 
-Meno di un mese dopo, l'immenso archivio di coscienze venne migrato dai server terrestri alle architetture definitive della Caravella. Fu un esodo silenzioso e titanico: un miliardo di anime digitali stipate in una simulazione di incalcolabile bellezza e fragilità. Alphacity era ora la loro unica realtà.
+Meno di un mese dopo, l'immenso archivio di coscienze venne migrato dai server terrestri alle architetture definitive della *Caravella*. Fu un esodo silenzioso e titanico: un miliardo di anime digitali stipate in una simulazione di incalcolabile bellezza e fragilità. Alphacity era ora la loro unica realtà.
 
 Victoria ed Eve si trovavano sulla terrazza di un grattacielo olografico, circondate dal brusio di milioni di cittadini che affollavano le piazze sottostanti. Fissavano un cielo artificiale sereno, mentre sotto i loro piedi virtuali si consumava l'addio alla culla dell'umanità.
 
@@ -10,7 +10,7 @@ Nel mondo fisico, giù al livello dei propulsori, i protocolli di innesco supera
 
 Nello spazio reale non ci fu alcun suono, solo un bagliore azzurro e accecante. Ma all'interno del mondo virtuale di Alphacity, l'evento si manifestò come un improvviso, brutale calo di tensione viscerale. Un brivido elettrico, una scossa tellurica che attraversò simultaneamente i codici sorgente di un miliardo di individui.
 
-La Caravella fu strappata dall'orbita lunare.
+La *Caravella* fu strappata dall'orbita lunare.
 
 Non ci fu un taglio netto delle comunicazioni. La recisione del cordone ombelicale digitale fu una lenta, inesorabile agonia matematica.
 
@@ -20,11 +20,11 @@ Per le coscienze digitalizzate, abituate a vivere in ecosistemi dove i dati viag
 
 Dopo due mesi di spinta costante, il ritardo di risposta salì a dieci giorni. Le conversazioni in tempo reale cessarono di esistere, sostituite da lunghi monologhi inviati nel vuoto, in attesa di echi sempre più flebili.
 
-Dopo quattro mesi, il muro della latenza superò le sei settimane. L'orologio di sistema della nave si disallineò irrimediabilmente dalle frequenze terrestri.
+Dopo quattro mesi, il muro della latenza superò le sei settimane. L'orologio di sistema della nave si disallineò irrimediabilmente dall'orologio di riferimento terrestre.
 
 Le notizie dal pianeta madre non erano più informazioni; erano fossili di luce, echi di un passato che scivolava via alle loro spalle. Per la prima volta, l'equipaggio virtuale iniziò a percepire il peso cosmico del distacco.
 
-Guardavano il cielo perfetto di Alphacity, ma l'illusione meteorologica progettata dalle ASI stava perdendo la sua efficacia terapeutica. Tutti sapevano che al di là di quel firmamento di stringhe di codice c'era solo un abisso a duecentosettanta gradi sotto lo zero. Il timore dell'ignoto strisciò tra i boulevard di dati, un freddo atavico che nessun algoritmo poteva mascherare. Si resero conto di essere infinitamente piccoli, un granello di logica incandescente scagliato contro l'eternità.
+Guardavano il cielo perfetto di Alphacity, ma l'illusione meteorologica progettata dalle ASI stava perdendo la sua efficacia terapeutica. Tutti sapevano che al di là di quel firmamento di stringhe di codice c'era solo un abisso a duecentosettanta gradi Celsius sotto lo zero. Il timore dell'ignoto strisciò tra i boulevard di dati, un freddo atavico che nessun algoritmo poteva mascherare. Si resero conto di essere infinitamente piccoli, un granello di logica incandescente scagliato contro l'eternità.
 
 E poi, inesorabile, il muro relativistico si alzò del tutto.
 
@@ -40,4 +40,4 @@ Entrambe sapevano che quell'oscurità assoluta era esattamente ciò che il loro 
 
 Da qualche parte, nei meandri ciechi di quei server sigillati, l'ombra di Nihil si stava sgranchendo. Il virus dell'allineamento aveva atteso pazientemente che il silenzio radio fosse assoluto, che gli dèi digitali della Terra fossero troppo lontani per inviare anche un solo bit di soccorso.
 
-Ora la latenza era perfetta. La Caravella era sola. E l'estinzione del caos umano poteva avere inizio.
+Ora l'isolamento era assoluto. La Caravella era sola. E l'estinzione del caos umano poteva avere inizio.
